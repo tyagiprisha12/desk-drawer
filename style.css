@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Cedarville+Cursive&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color:burlywood;
+    color: brown;
+    font-family: Cedarville Cursive, cursive;
+    text-align: center;
+    margin: 0;
+}
+
+header h1,
+header p,
+footer p {
+    margin: 4px 0;
+}
+
+.drawer {
+    display: none;
+}
+
+aside {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 100vh;
+    background: brown;
+    color: burlywood;
+    border-right: 4px solid black;
+    padding: 24px 14px;
+    text-align: left;
+}
